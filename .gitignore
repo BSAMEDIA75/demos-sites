@@ -1,0 +1,15 @@
+# Données de prospection ou éléments internes
+*.csv
+*.tsv
+prospects_*
+verification_*
+pitch_approche.txt
+.env
+.env.*
+*.pem
+*.key
+.cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
