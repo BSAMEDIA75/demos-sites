@@ -8,20 +8,18 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
 
+# Les déploiements Pages en cours ne sont jamais annulés (recommandation GitHub) ;
+# les publications rapprochées s'enchaînent dans l'ordre.
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -35,9 +33,13 @@ jobs:
           path: .
           include-hidden-files: true
 
-      - name: Wait for Pages artifact metadata
-        run: sleep 10
-
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
