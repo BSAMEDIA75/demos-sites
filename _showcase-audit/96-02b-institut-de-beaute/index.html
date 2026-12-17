@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Maquette non officielle de Exemple fictif — Institut de beauté à Ville De Démonstration; présentation de l’adresse et des données publiques disponibles.">
-<title>Exemple fictif — Institut de beauté — Ville De Démonstration</title>  <link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="description" content="Maquette non officielle de Exemple fictif · Institut de beauté &amp; esthétique à Lyon; présentation de l’adresse et des données publiques disponibles.">
+<title>Exemple fictif · Institut de beauté &amp; esthétique — Lyon</title>  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant%20Garamond:wght@400;500;600&amp;family=Plus%20Jakarta%20Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <meta name="theme-color" content="#141311">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant%20Garamond:wght@400;500;600;700&amp;family=Plus%20Jakarta%20Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#F5F2EC">
 <style id="design-preset-overrides">
-/* Design preset: hagi_editorial. Keep this file local and dependency-light. */
-:root{--design-bg:#141311;--design-surface:#1F1D1A;--design-text:#F4F0EA;--design-accent:#C8A97E;--design-accent-alt:#A88A64;--design-muted:#B8B0A5;--design-border:#484138;--ink:#F4F0EA;--paper:#141311;--surface:#1F1D1A;--lime:#C8A97E;--rust:#A88A64;--muted:#B8B0A5;--rule:#484138;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',Arial,sans-serif;--hairline-plate:#141311;--hairline-hi:#F4F0EA;--hairline-edge:#C8A97E;--hairline-mid:#A88A64;--hairline-lo:#484138;color-scheme:dark}
+/* Design preset: beauty_aesthetics. Keep this file local and dependency-light. */
+:root{--design-bg:#F5F2EC;--design-surface:#E9E4DA;--design-text:#272822;--design-accent:#87977E;--design-accent-alt:#BD9275;--design-muted:#686B63;--design-border:#D8D1C5;--ink:#272822;--paper:#F5F2EC;--surface:#E9E4DA;--lime:#87977E;--rust:#BD9275;--muted:#686B63;--rule:#D8D1C5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Plus Jakarta Sans',Arial,sans-serif;--hairline-plate:#F5F2EC;--hairline-hi:#272822;--hairline-edge:#87977E;--hairline-mid:#BD9275;--hairline-lo:#D8D1C5;color-scheme:dark}
 html{scroll-behavior:smooth;background:var(--design-bg)}
 body{background:var(--design-bg);color:var(--design-text);font-family:var(--sans);line-height:1.6}
 a{color:inherit}
@@ -15,9 +15,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;text-wr
 h1{font-size:clamp(3.2rem,8vw,7.8rem);line-height:.96;max-width:9ch}
 h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 .top{position:relative;background:var(--design-bg);border-color:var(--design-border)}
-.brand-mark{background:var(--design-accent);color:#141311}
-.nav-links .nav-book,.button{background:var(--design-accent);border-color:var(--design-accent);color:#141311;transition:transform .22s ease,background-color .22s ease,color .22s ease}
-.nav-links .nav-book:hover,.button:hover{background:var(--design-accent-alt);border-color:var(--design-accent-alt);color:#141311;transform:translateY(-2px)}
+.brand-mark{background:var(--design-accent);color:#FFFFFF}
+.nav-links .nav-book,.button{background:var(--design-accent);border-color:var(--design-accent);color:#FFFFFF;transition:transform .22s ease,background-color .22s ease,color .22s ease}
+.nav-links .nav-book:hover,.button:hover{background:var(--design-accent-alt);border-color:var(--design-accent-alt);color:#FFFFFF;transform:translateY(-2px)}
 .hero{min-height:min(94svh,64rem);padding-block:clamp(4rem,9vw,8rem)}
 .hero-copy,.intro,.booking p{color:var(--design-muted)}
 .eyebrow,.service-number{color:var(--design-accent);letter-spacing:.15em}
@@ -33,7 +33,7 @@ h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 .service{background:var(--design-surface);transition:transform .25s ease,background-color .25s ease}
 .service:nth-child(2){transform:translateY(1.25rem);margin-bottom:1.25rem}
 .service:hover{transform:translateY(-3px)}
-.visit{background:var(--design-surface);color:#F4F0EA;border-color:var(--design-border)}
+.visit{background:var(--design-surface);color:#272822;border-color:var(--design-border)}
 .visit .eyebrow,.visit-card h3{color:var(--design-accent)}
 .visit .intro,.visit-card .source-note,.visit-card dt{color:var(--design-muted)}
 .visit-card{border-color:var(--design-border)}
@@ -41,7 +41,7 @@ h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 .source-note,.footer{color:var(--design-muted)}
 .footer{border-color:var(--design-border)}
 .menu-toggle{display:none;border:1px solid var(--design-border);background:transparent;color:var(--design-text);font:600 .85rem var(--sans);padding:.7rem .85rem;cursor:pointer}
-.booking-fixed{position:fixed;z-index:50;right:clamp(1rem,3vw,2rem);bottom:calc(1rem + env(safe-area-inset-bottom));display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.85rem 1.2rem;background:var(--design-accent);color:#141311;border:1px solid var(--design-accent);font:700 .88rem var(--sans);text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.2);transition:transform .2s ease}
+.booking-fixed{position:fixed;z-index:50;right:clamp(1rem,3vw,2rem);bottom:calc(1rem + env(safe-area-inset-bottom));display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.85rem 1.2rem;background:var(--design-accent);color:#FFFFFF;border:1px solid var(--design-accent);font:700 .88rem var(--sans);text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.2);transition:transform .2s ease}
 .booking-fixed:hover{transform:translateY(-2px);background:var(--design-accent-alt)}
 .review-strip{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:clamp(1.5rem,4vw,3rem);background:var(--design-surface);border:1px solid var(--design-border)}
 .review-strip h3{margin:0;font:500 clamp(1.5rem,3vw,2.4rem)/1.1 var(--serif)}
@@ -58,7 +58,7 @@ h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 .hero-editorial h1 em{display:block;color:var(--design-accent);font-weight:400}
 .hero-editorial .hero-description{max-width:36rem;color:rgba(255,255,255,.82);font-size:clamp(1rem,1.35vw,1.18rem)}
 .hero-editorial .hero-actions{position:relative;z-index:2}
-.hero-editorial .button{border:1px solid var(--design-accent);background:var(--design-accent);color:#141311;transition:transform .6s cubic-bezier(.16,1,.3,1),background-color .25s ease}
+.hero-editorial .button{border:1px solid var(--design-accent);background:var(--design-accent);color:#FFFFFF;transition:transform .6s cubic-bezier(.16,1,.3,1),background-color .25s ease}
 .hero-editorial .button:hover{transform:translateY(-3px);background:var(--design-accent-alt)}
 .hero-meta{position:absolute;right:var(--gutter);bottom:var(--gutter);z-index:2;color:rgba(255,255,255,.75);font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;writing-mode:vertical-rl}
 .hairline-stage{position:absolute;z-index:1;right:8%;top:12%;width:min(28vw,24rem);opacity:.28;pointer-events:none}
@@ -95,7 +95,7 @@ h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 .js [data-reveal].is-visible{opacity:1;transform:none}
 [data-tab-panel][hidden]{display:none!important}
 [data-tab-group] [role=tab]{border:1px solid var(--design-border);background:transparent;color:var(--design-text);padding:.8rem 1rem;cursor:pointer;font:600 .9rem var(--sans)}
-[data-tab-group] [role=tab][aria-selected=true]{background:var(--design-accent);border-color:var(--design-accent);color:#141311}
+[data-tab-group] [role=tab][aria-selected=true]{background:var(--design-accent);border-color:var(--design-accent);color:#FFFFFF}
 @media(max-width:760px){
  .nav{position:relative;flex-wrap:wrap}
  .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
@@ -123,23 +123,23 @@ h2{font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.02}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.js [data-reveal]{opacity:1;transform:none}}
 </style>
-<style id="showcase-disclaimer-style">.showcase-disclaimer{position:fixed;z-index:100;left:1rem;bottom:1rem;padding:.65rem .85rem;background:rgba(15,18,22,.88);color:#fff;border:1px solid rgba(255,255,255,.25);font:500 .72rem/1.35 system-ui,sans-serif;backdrop-filter:blur(8px);border-radius:999px}@media(max-width:600px){.showcase-disclaimer{left:.6rem;right:.6rem;bottom:.6rem;text-align:center;border-radius:8px}}</style></head><body data-editorial="true" data-design-preset="hagi_editorial">
+</head><body data-editorial="true" data-design-preset="beauty_aesthetics">
 <div class="grain-overlay" aria-hidden="true"></div><a class="skip-link" href="#contenu">Aller au contenu principal</a>
-<header class="top"><nav class="nav" aria-label="Navigation principale"><a class="brand" href="#accueil" aria-label="Exemple fictif — Institut de beauté, accueil">Exemple fictif — Institut de beauté</a>
+<header class="top"><nav class="nav" aria-label="Navigation principale"><a class="brand" href="#accueil" aria-label="Exemple fictif · Institut de beauté &amp; esthétique, accueil">Exemple fictif · Institut de beauté &amp; esthétique</a>
 <button class="menu-toggle" id="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Ouvrir le menu">Menu</button>
 <div class="nav-links" id="site-menu"><a href="#lieu">L’adresse</a><a href="#informations">Informations</a><a href="#avis-publics">Avis publics</a></div></nav></header>
 <main id="contenu">
-<section data-reveal class="hero hero-editorial" id="accueil" aria-labelledby="page-title"><div class="hero-media"><img src="https://images.unsplash.com/photo-1792523297859-6b92444b583c?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Fauteuils et miroirs dans un salon de barbier sombre" fetchpriority="high"></div>
-<div class="hero-copy"><p class="eyebrow">Coiffure &amp; barbier · Ville De Démonstration · 00000</p><h1 id="page-title">Exemple fictif — Institut de beauté <em>à Ville De Démonstration</em></h1>
-<p class="hero-description">Une page de présentation pour retrouver l’adresse, les coordonnées et les informations publiques disponibles.</p><div class="hero-actions"></div>
+<section data-reveal class="hero hero-editorial" id="accueil" aria-labelledby="page-title"><div class="hero-media"><img src="https://images.unsplash.com/photo-1559185590-fcf099ac62c5?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Cabine de spa calme préparée pour un modelage relaxant" fetchpriority="high"></div>
+<div class="hero-copy"><p class="eyebrow">Institut de beauté &amp; esthétique · Lyon · 69002</p><h1 id="page-title">Exemple fictif · Institut de beauté &amp; esthétique <em>à Lyon</em></h1>
+<p class="hero-description">Un espace dédié aux soins du visage, au modelage et à la beauté des mains et des pieds.</p><div class="hero-actions"></div>
 <p class="source-note">Activité enregistrée · NAF 96.02B · maquette non officielle</p></div><span class="hero-meta">Aperçu de démonstration · BSA MEDIA</span>
-<div class="hairline-stage" id="hairline-stage" data-hairline-stage aria-hidden="true" style="--hairline-plate:#141311;--hairline-hi:#F4F0EA;--hairline-edge:#C8A97E;--hairline-mid:#A88A64;--hairline-lo:#484138"><svg class="hairline-fallback" viewBox="0 0 400 320" role="presentation" aria-hidden="true"><g><path d="M196 149 C194 118 178 56 196 8 C202 39 207 91 206 151 Z" class="sil hi"/><path d="M204 149 C206 118 222 56 204 8 C198 39 193 91 194 151 Z" class="sil"/><path d="M199 143 L199 186 M201 143 L201 186" class="nf lo"/><circle cx="184" cy="237" r="28" class="sil"/><circle cx="216" cy="237" r="28" class="sil hi"/><circle cx="200" cy="155" r="7" class="dot"/></g></svg></div></section>
-<section data-reveal class="section section-editorial" id="lieu" aria-labelledby="lieu-title"><div class="section-inner"><p class="section-kicker">01 · L’adresse</p><div class="editorial-two-col"><h2 id="lieu-title">Un point de repère local.</h2><div class="editorial-copy"><p><strong>Exemple fictif — Institut de beauté</strong> · Ville De Démonstration (00000).</p><p>Adresse fictive — exemple visuel uniquement, 00000 Ville De Démonstration</p><div class="fact-grid"><div class="fact-card"><dt>Ville</dt><dd>Ville De Démonstration</dd></div><div class="fact-card"><dt>Activité</dt><dd>Coiffure &amp; barbier</dd></div></div></div></div>
-<div class="editorial-media-grid"><figure class="photo-frame"><img src="https://images.unsplash.com/photo-1791090411636-01575a66519c?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Un barbier travaille la coupe de son client" loading="lazy" fetchpriority="auto"><a class="photo-credit" href="https://unsplash.com/photos/barber-cutting-hair-in-salon-b7uhpkv7yhQ" target="_blank" rel="noopener noreferrer">Photo · John Rodriguez / Unsplash</a></figure><figure class="photo-frame"><img src="https://images.unsplash.com/photo-1781633445990-6d6265cc8882?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Rasoirs et blaireaux de barbier" loading="lazy" fetchpriority="auto"><a class="photo-credit" href="https://unsplash.com/photos/grooming-tools-safety-razors-and-shaving-brushes-w9NSEfA9yRQ" target="_blank" rel="noopener noreferrer">Photo · David Trinks / Unsplash</a></figure></div></div></section>
-<section data-reveal class="section section-editorial" id="informations" aria-labelledby="info-title"><div class="section-inner"><p class="section-kicker">02 · Informations pratiques</p><div class="editorial-two-col"><h2 id="info-title">Les informations utiles.</h2><div class="editorial-copy"><p>Les horaires et tarifs ci-dessous apparaissent uniquement lorsqu’ils ont été retrouvés dans une source publique consultable.</p><dl class="fact-grid"><div class="fact-card"><dt>Adresse</dt><dd>Adresse fictive — exemple visuel uniquement, 00000 Ville De Démonstration</dd></div></dl><div class="source-list"></div></div></div></div></section>
-<section data-reveal class="section section-editorial" id="avis-publics" aria-labelledby="reviews-title"><div class="section-inner"><p class="section-kicker">03 · Avis publics</p><h2 id="reviews-title">Les retours accessibles.</h2><div class="review-panel"><div><p>Consultez les avis associés à l’établissement sur une fiche publique.</p></div></div><p class="trust-note">Aucun avis ni note n’est reproduit dans cette maquette sans source publique correspondante.</p></div></section>
-<section data-reveal class="section section-editorial" id="acces" aria-labelledby="contact-title"><div class="section-inner"><p class="section-kicker">04 · Contact</p><div class="editorial-two-col"><h2 id="contact-title">Un contact direct.</h2><div class="editorial-copy"><p>Retrouvez les coordonnées professionnelles publiées pour l’établissement et vérifiez les informations auprès de sa fiche de référence.</p><dl class="fact-grid"><div class="fact-card"><dt>Adresse</dt><dd>Adresse fictive — exemple visuel uniquement, 00000 Ville De Démonstration</dd></div></dl><div class="hero-actions"></div><p class="trust-note">Maquette de présentation BSA MEDIA · non officielle · les informations métier sont à valider par l’établissement.</p></div></div></div><p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Adresse%20fictive%20%E2%80%94%20exemple%20visuel%20uniquement%2C%2000000%20Ville%20De%20D%C3%A9monstration" target="_blank" rel="noopener noreferrer">Ouvrir l’itinéraire ↗</a></p></section>
-</main><footer class="footer"><div class="section-inner">Exemple fictif — Institut de beauté · Ville De Démonstration · Aperçu de démonstration</div></footer>
+<div class="hairline-stage" id="hairline-stage" data-hairline-stage aria-hidden="true" style="--hairline-plate:#F5F2EC;--hairline-hi:#272822;--hairline-edge:#87977E;--hairline-mid:#BD9275;--hairline-lo:#D8D1C5"><svg class="hairline-fallback" viewBox="0 0 400 320" role="presentation" aria-hidden="true"><g><path d="M200 45 C154 89 150 134 200 164 C250 134 246 89 200 45 Z M200 164 C149 151 115 178 130 224 C177 231 199 205 200 164 Z M200 164 C251 151 285 178 270 224 C223 231 201 205 200 164 Z" class="nf sil hi"/><path d="M200 164 V278 M161 246 H239" class="nf lo"/></g></svg></div></section>
+<section data-reveal class="section section-editorial" id="lieu" aria-labelledby="lieu-title"><div class="section-inner"><p class="section-kicker">01 · L’adresse</p><div class="editorial-two-col"><h2 id="lieu-title">Un point de repère local.</h2><div class="editorial-copy"><p><strong>Exemple fictif · Institut de beauté &amp; esthétique</strong> · Lyon (69002).</p><p>Adresse fictive de démonstration, 69002 Lyon</p><div class="fact-grid"><div class="fact-card"><dt>Ville</dt><dd>Lyon</dd></div><div class="fact-card"><dt>Activité</dt><dd>Institut de beauté &amp; esthétique</dd></div></div></div></div>
+<div class="editorial-media-grid"><figure class="photo-frame"><img src="https://images.unsplash.com/photo-1757689373248-a6cd07328ba5?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Soin du visage réalisé en cabine esthétique" loading="lazy" fetchpriority="auto"><a class="photo-credit" href="https://unsplash.com/photos/spa-treatment-with-a-towel-covering-the-face-EpKT9rdinCA" target="_blank" rel="noopener noreferrer">Photo · Stephen Olmo / Unsplash</a></figure><figure class="photo-frame"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Manucure avec pose de vernis en institut de beauté" loading="lazy" fetchpriority="auto"><a class="photo-credit" href="https://unsplash.com/photos/a-woman-getting-her-nails-done-at-a-nail-salon-gb6gtiTZKB8" target="_blank" rel="noopener noreferrer">Photo · Giorgio Trovato / Unsplash</a></figure></div></div></section>
+<section data-reveal class="section section-editorial" id="informations" aria-labelledby="info-title"><div class="section-inner"><p class="section-kicker">02 · Informations pratiques</p><div class="editorial-two-col"><h2 id="info-title">Soins esthétiques &amp; tarifs indicatifs</h2><div class="editorial-copy"><p>Exemples de prestations et repères tarifaires de démonstration, à confirmer par l’institut avant publication.</p><dl class='fact-grid sector-offerings'><div class="fact-card"><dt>Soin du visage</dt><dd>Nettoyage, hydratation et rituel adapté aux besoins de la peau.</dd><p class="source-note">Repère indicatif : 55–85 €</p></div><div class="fact-card"><dt>Modelage corps relaxant</dt><dd>Un temps de détente avec une gestuelle de modelage à préciser.</dd><p class="source-note">Repère indicatif : 60–95 €</p></div><div class="fact-card"><dt>Manucure &amp; beauté des pieds</dt><dd>Mise en beauté des ongles des mains et des pieds.</dd><p class="source-note">Repère indicatif : 25–60 €</p></div><div class="fact-card"><dt>Beauté du regard &amp; épilation</dt><dd>Prestations esthétiques à choisir selon la zone et le besoin.</dd><p class="source-note">Tarif à confirmer</p></div></dl><dl class="fact-grid"><div class="fact-card"><dt>Adresse</dt><dd>Adresse fictive de démonstration, 69002 Lyon</dd></div></dl><div class="source-list"></div></div></div></div></section>
+<section data-reveal class="section section-editorial" id="avis-publics" aria-labelledby="reviews-title"><div class="section-inner"><p class="section-kicker">03 · Avis publics</p><h2 id="reviews-title">Avis et retours sur les prestations</h2><div class="review-panel"><div><p>Consultez les avis associés à l’établissement sur une fiche publique.</p></div></div><p class="trust-note">Exemple de témoignage fictif, uniquement pour illustrer la mise en page : « Le soin du visage et le modelage m’ont offert une vraie parenthèse de détente. » À remplacer par un avis client authentique et autorisé.</p></div></section>
+<section data-reveal class="section section-editorial" id="acces" aria-labelledby="contact-title"><div class="section-inner"><p class="section-kicker">04 · Contact</p><div class="editorial-two-col"><h2 id="contact-title">Un contact direct.</h2><div class="editorial-copy"><p>Pour réserver un soin du visage, un modelage corps, une manucure, une beauté des pieds ou une prestation d’épilation, contactez directement l’institut.</p><dl class="fact-grid"><div class="fact-card"><dt>Adresse</dt><dd>Adresse fictive de démonstration, 69002 Lyon</dd></div></dl><div class="hero-actions"></div><p class="trust-note">Maquette de présentation BSA MEDIA · non officielle · les informations métier sont à valider par l’établissement.</p></div></div></div><p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Adresse%20fictive%20de%20d%C3%A9monstration%2C%2069002%20Lyon" target="_blank" rel="noopener noreferrer">Ouvrir l’itinéraire ↗</a></p></section>
+</main><footer class="footer"><div class="section-inner">Exemple fictif · Institut de beauté &amp; esthétique · Lyon · Aperçu de démonstration</div></footer>
 <span class="editorial-badge">Maquette non officielle · BSA MEDIA</span><!-- Hairline Create kernel license
 MIT License
 
@@ -887,7 +887,7 @@ var HL = (() => {
   HL.inject(document);
   const svg = HL.mk("svg", {viewBox:"0 0 400 320", role:"presentation", "aria-hidden":"true", focusable:"false"}, stage);
   const figure = HL.mk("g", {}, svg);
-  const drawing = [["path", {"d": "M196 149 C194 118 178 56 196 8 C202 39 207 91 206 151 Z", "class": "sil hi"}], ["path", {"d": "M204 149 C206 118 222 56 204 8 C198 39 193 91 194 151 Z", "class": "sil"}], ["path", {"d": "M199 143 L199 186 M201 143 L201 186", "class": "nf lo"}], ["circle", {"cx": "184", "cy": "237", "r": "28", "class": "sil"}], ["circle", {"cx": "216", "cy": "237", "r": "28", "class": "sil hi"}], ["circle", {"cx": "200", "cy": "155", "r": "7", "class": "dot"}]];
+  const drawing = [["path", {"d": "M200 45 C154 89 150 134 200 164 C250 134 246 89 200 45 Z M200 164 C149 151 115 178 130 224 C177 231 199 205 200 164 Z M200 164 C251 151 285 178 270 224 C223 231 201 205 200 164 Z", "class": "nf sil hi"}], ["path", {"d": "M200 164 V278 M161 246 H239", "class": "nf lo"}]];
   for (const [tag, attrs] of drawing) HL.mk(tag, attrs, figure);
   stage.querySelector(".hairline-fallback")?.remove();
   const motion = HL.tween(0, 360);
@@ -906,7 +906,7 @@ var HL = (() => {
   });
 })();
 </script>
-<a class="booking-fixed" href="https://www.google.com/maps/search/?api=1&amp;query=Adresse%20fictive%20%E2%80%94%20exemple%20visuel%20uniquement%2C%2000000%20Ville%20De%20D%C3%A9monstration" aria-label="Ouvrir l’itinéraire">Ouvrir l’itinéraire <span aria-hidden="true">↗</span></a>
+<a class="booking-fixed" href="https://www.google.com/maps/search/?api=1&amp;query=Adresse%20fictive%20de%20d%C3%A9monstration%2C%2069002%20Lyon" aria-label="Ouvrir l’itinéraire">Ouvrir l’itinéraire <span aria-hidden="true">↗</span></a>
 <script id="site-interactions">
 (() => {
   const toggle = document.getElementById("site-menu-toggle");
@@ -971,4 +971,4 @@ var HL = (() => {
   }
 })();
 </script>
-<div class="showcase-disclaimer" role="note">Audit design · 96.02B · Hagi&#x27;s Editorial · contenu fictif</div></body></html>
+</body></html>
